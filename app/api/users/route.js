@@ -20,6 +20,8 @@ export async function POST(request) {
     });
 }
 
+
+//For update everything of user we use PUT method
 export async function PUT(request) {
     const db = await connectDB();
     const body = await request.json();
@@ -44,6 +46,7 @@ export async function PUT(request) {
     });
 }
 
+//For update specific fields of user we use PATCH method
 export async function PATCH(request) {
     const db = await connectDB();
     const body = await request.json();

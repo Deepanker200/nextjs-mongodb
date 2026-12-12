@@ -16,7 +16,7 @@ export default function UserPage() {
 
         fetchData() 
     }, [])
-
+    
     console.log("Users:", user);
     
 
